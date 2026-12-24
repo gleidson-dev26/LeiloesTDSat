@@ -1,0 +1,11 @@
+# Sistema de Casa de Leilões (LeiloesTDSat)
+
+## Sobre o Projeto
+Sistema desktop desenvolvido para informatizar e gerenciar as rotinas de uma casa de leilões, permitindo o cadastro de produtos e itens para leilão, controle de status (à venda ou vendido) e consulta de registros.
+
+## Tecnologias Utilizadas
+* **Linguagem de Programação:** Java (JDK)
+* **Interface Gráfica:** Java Swing
+* **IDE de Desenvolvimento:** Apache NetBeans
+* **Banco de Dados:** MySQL
+* **Versionamento:** Git e GitHub
